@@ -1,8 +1,6 @@
 
   # Revamp Coffee Shop Website
 
-  
-  
   ## Running the code
 
   Run `npm i` to install the dependencies.

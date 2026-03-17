@@ -184,7 +184,6 @@ function App() {
     <div className="min-h-screen bg-[#0f0f0f]" style={{ fontFamily: "'Inter', sans-serif" }}>
       <Navigation />
       
-      {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <div 
           className="absolute inset-0 z-0"
@@ -214,7 +213,7 @@ function App() {
         </div>
       </section>
 
-      {/* About Section - Biz haqimizda */}
+
       <section id="about" className="py-32 px-6 bg-[#0f0f0f] scroll-mt-20">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
