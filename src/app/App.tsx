@@ -105,25 +105,25 @@ function App() {
   const milkshakes = [
     {
       id: 1,
-      title: 'Shokoladnyy',
+      title: 'Shokoladli',
       prices: '35,000 som',
       image: 'https://i.pinimg.com/736x/ca/57/a0/ca57a06fff117a65d682652338581c26.jpg',
     },
     {
       id: 2,
-      title: 'Bananvyyy',
+      title: 'Banali',
       prices: '35,000 som',
       image: 'https://i.pinimg.com/1200x/c7/68/87/c76887cc112f7e545f228a3e4fb030fb.jpg',
     },
     {
       id: 3,
-      title: 'Klubnichnyy',
+      title: 'Klubnikali',
       prices: '35,000 som',
       image: 'https://i.pinimg.com/1200x/cd/83/3e/cd833ec2d7057b9212e0e65ac2471f4b.jpg',
     },
     {
       id: 4,
-      title: 'Snickers',
+      title: 'Snikersli',
       prices: '35,000 som',
       image: 'https://i.pinimg.com/736x/6c/95/ca/6c95cac9150300657f919cc43e0514b3.jpg',
     },
@@ -135,7 +135,7 @@ function App() {
     },
     {
       id: 6,
-      title: 'Bounty',
+      title: 'Bountli',
       prices: '35,000 som',
       image: 'https://i.pinimg.com/1200x/8a/c4/40/8ac440dff16223f2ccffd3856fab14ad.jpg',
     },
